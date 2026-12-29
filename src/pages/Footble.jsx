@@ -7,7 +7,7 @@ export const FootbleContext = createContext();
 
 const Footble = () => {
     BgColor('#EFEEED')
-    fetch('https://api.sportsdata.io/v4/soccer/odds/json/BettingPlayerPropsByGameID/epl/78752?key=d2ddee7aebb94f94bbed5f74e908c34b')
+    fetch('')
   .then(response => {
     if (!response.ok) {
       throw new Error('Network response was not ok ' + response.statusText);
